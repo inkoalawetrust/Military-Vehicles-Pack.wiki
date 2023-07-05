@@ -25,14 +25,25 @@ The damage type used by the bullets fired by the turret emplacements in the Smar
 # Default damage factors
 
 All damage: 0.9x
+
 Drowning/Poison/PoisonCloud: 0.0x, since the vehicles are not themselves alive, they are not affected by these effects.
+
 Melee: 0.2x
+
 Electric: 0.2x
+
 Explosion/Explosive/ExplosiveImpact: 0.75x
+
 Grenade: 0.7x
+
 Hitscan: 0.8x, internally, this is the default generic damage type actually used by hitscan attacks. And therefore should cover most modded hitscans.
+
 Fire: 0.8x
+
 Crush: 1.5x
+
 Disintegrate: 1.5x
+
 Railgun: 2.0x
+
 Falling: 1.25x
