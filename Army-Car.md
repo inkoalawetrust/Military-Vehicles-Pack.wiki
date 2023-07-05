@@ -8,8 +8,14 @@ Editor name: Army Car
 
 Editor folder: Vehicles/Army Car
 
-Editor number: 17000 
+Editor number: 17000
 
+### [[Damage factors|Damage factors and types]]
+* MarineGrenade: 1.25x
+* Grenade: 1.25x
+* RifleBullet: 0.9x
+
+### Description
 The Army Car is the first vehicle in the MVP, and the second weakest vehicle in pack. It's fast but fairly fragile. And it's only attacks are its' optional pain ray that stuns enemies, and the ability to drop 3 marines. It also has the ability to carry supplies that the player can use. The design of the car is based on [the Mowag Eagle II](https://www.flickr.com/photos/massimofoti/49067739727).
 
 ### Pain ray
