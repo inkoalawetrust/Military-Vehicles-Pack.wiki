@@ -129,9 +129,9 @@ This is the prop version of the APC after it is killed normally. Unlike the wrec
 
 #### User variables:
 * User_WreckState: The state the wreck is in, this is a number, so it supports the following values:
-    0. The APC wreck is totally burnt out and inert. This is the default.
-    1. The APC wreck is burning with its’ doors and hatches closed.
-    2. Ditto, both the doors and hatches are open.
+    - 0: The APC wreck is totally burnt out and inert. This is the default.
+    - 1: The APC wreck is burning with its’ doors and hatches closed.
+    - 2: Ditto, both the doors and hatches are open.
 * User_Turret: The destroyed turret the APC wreck should have, this behaves the same as on the NPC and prop versions of the APC. Except for the turret being spawned being dead of course.
 * User_TurretAngle: The angle the destroyed turret should be facing relative to the APC. Use -1 for a random angle.
 * User_CannonHatchOpen: Does the autocannon have its’ hatch open ? Used only by the autocannon.
