@@ -72,7 +72,9 @@ The design of the turret is based on [one of the available turrets for the Lazar
 
 #### Turret Traverse:
 [These traverse rates are based on the Lazar 3s' 30mm autocannon turret.](https://www.yugoimport.com/en/products/land-forces/combat-and-non-combat-vehicles-and-upgrade-programs/wheeled-armored-vehicles/lazar-3)
+
 Horizontal traverse: 55 degrees per second, AKA 6.5 seconds for a 360 turn, 1.5 degrees per tick
+
 Vertical traverse: 30 degrees per second, AKA 12 seconds for a 360 turn, 0.85 degrees per tick
 
 ### Autocannon turret
@@ -92,7 +94,9 @@ This turret design is also based on of the Lazar 3s’ turrets.
 
 #### Turret Traverse:
 [These traverse rates are based on the Lazar 3s' 30mm autocannon turret.](https://www.yugoimport.com/en/products/land-forces/combat-and-non-combat-vehicles-and-upgrade-programs/wheeled-armored-vehicles/lazar-3)
+
 Horizontal traverse: 55 degrees per second, AKA 6.5 seconds for a 360 turn, 1.5 degrees per tick
+
 Vertical traverse: 30 degrees per second, AKA 12 seconds for a 360 turn, 0.85 degrees per tick
 
 ### Small machine gun
@@ -106,7 +110,9 @@ When firing, the MG will try to avoid attacking the exact same target as the aut
 
 #### Turret Traverse:
 [These traverse rates are based on the Lazar 3s' 12.7mm turret.](https://www.yugoimport.com/en/products/land-forces/combat-and-non-combat-vehicles-and-upgrade-programs/wheeled-armored-vehicles/lazar-3)
+
 Horizontal traverse: 50 degrees per second, AKA 7.2 seconds for a 360 turn, 1.4 degrees per tick
+
 Vertical traverse: 37 degrees per second, AKA 9.7 seconds for a 360 turn, 1 degree per tick
 
 ## Vehicle Props
