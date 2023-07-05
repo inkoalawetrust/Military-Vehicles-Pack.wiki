@@ -10,6 +10,9 @@ Editor folder: Vehicles/Army Car
 
 Editor number: 17000
 
+### [[Aliases]]
+* MVP_ArmyCar_PainRay: Spawns a car with the pain ray attached (User_PainRay enabled).
+
 ### [[Damage factors|Damage factors and types]]
 * MarineGrenade: 1.25x
 * Grenade: 1.25x
