@@ -5,6 +5,10 @@ This page lists the default vehicle damage factors, shared by all MVP vehicles u
 # Damage types
 #### Explosion/Explosive/ExplosiveImpact
 Generic damage types for explosions, the explosions produced by the MVP (Such as death effects, explosive attacks, etc) use these types. Usually all 3 of these types have the exact same value since they are just synonyms. The _ExplosiveImpact_ type itself is not used by the MVP. But it IS used by [[Project Brutality|https://github.com/pa1nki113r/Project_Brutality]].
+#### Shrapnel
+Generic damage type that is presumably used by most mods for, well, shrapnel. Brutal Doom uses this type for its' frag grenades.
+#### Plasma
+Generic damage type that is presumably used for plasma attacks. Brutal Doom uses this too, but most mods with plasma weapons probably do too.
 #### Grenade
 A generic damage type presumably used by at least some mods for grenade blasts. In the future, marine grenades will use this damage type instead of _MarineGrenade_.
 #### Autocannon
@@ -37,6 +41,8 @@ Explosion/Explosive/ExplosiveImpact: 0.75x
 Grenade: 0.7x
 
 Hitscan: 0.8x, internally, this is the default generic damage type actually used by hitscan attacks. And therefore should cover most modded hitscans.
+
+Shrapnel: 0.6x
 
 Fire: 0.8x
 
