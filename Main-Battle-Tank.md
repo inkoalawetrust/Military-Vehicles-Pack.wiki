@@ -1,4 +1,4 @@
-(TODO: ADD EDITOR SPRITE HERE ONCE THE MBT BRANCH IS MERGED.)
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/mbt/Sprites/Vehicles/MBT/MMBT%5B2.png)
 
 Health: 6000
 
@@ -41,7 +41,7 @@ TODO: Write the rest of the article.
 The tanks' turret has several ammunition types it can switch between. Which also make it adjust it's target prediction based on the current rounds' velocity.
 
 #### HEAT
-(Add in-universe description, followed by in-game explanation)
+(Add in-universe descriptions, followed by in-game explanations)
 ##### Conditions
 (When does the tank pick this)
 #### APFSDS
@@ -58,12 +58,33 @@ The tank has two optional remote weapon stations that can be attached to the tur
 In addition to all its' attacks, the tank also has 4 different methods for defending itself.
 
 #### Smokescreens
+(Add image)
+If the tank determines it is in too great of a danger, it will deploy a temporary smoke screen for a few seconds and stay in place. Which will make it harder for enemies to aim at both the tank [[and any actors trying to aim through the smoke|https://zdoom.org/wiki/Actor_flags#DOSHADOWBLOCK]]*.
+
+##### Conditions
+The tank decides to deploy smoke based on how overall dangerous enemies around the hulls' target (Or if it has none, the hull itself) are. In addition, it becomes extra likely to deploy smoke if the hulls' target is extra dangerous. If -fastmonsters is on, it becomes even more overall likely to deploy smoke, since fast projectiles are more dangerous.
+
+*The MVP adds the flag to any monster spawned that doesn't already have the flag, as long as they don't also spawn with the ability to see through shadow-related flags. Or already have the flag on. If there's over 2000 total monsters on the map, any other monsters from that point on will not have the flag. Actors that are like Lost Souls are also ignored, that being, actors that spawn with +FLOAT and the +SKULLFLY or +RETARGETAFTERSLAM flags. This allows even vanilla or other custom monsters to be affected by smokescreens.
 
 #### Hull down
+(Add image)
+When driving around, the tank can stop moving and take a hull down position behind any piece of level geometry that is 45 map units above the tanks' bottom, and less than 77 map units above the tank. This works similar to how marines can take cover, except that the tank ignores other solid actors, since enemy APFSDS rounds can punch straight through them. This defense can be disabled with User_NoHullDown.
+
+##### Conditions
+The tank hull will exit this position if 5 to 10 seconds have passed since the covering level geometry have moved away, the turret has had no target, or the turrets' target has not been in the turrets' sight. It will also immediately begin moving again if the turret is trying to aim too high or low down, there is too much danger within 512 MU of the tank, or there is an enemy within 192 MU or less of the tank.
 
 #### Hard-kill APS
+(Add image)
+
+The tank can optionally defend itself with a [[hard-kill APS|https://en.wikipedia.org/wiki/Active_protection_system#Hard-kill_measures]]. Which will shoot down incoming enemy projectiles in a 360 degree, 640 map unit radius around the tank. And prioritizes the most powerful projectile that is about to hit the tank. The cooldown for this APS can be set with User_APSDelay.
+
+##### Conditions
+The hard-kill APS can shoot down any projectile with a [[velocity|https://zdoom.org/wiki/Actor_properties#Speed]] below 200 map units per tick (218 m/s), with a 100% success rate, this includes all vanilla projectiles and enemy ATGMs. However, if the projectile is faster than 200 mu/tic, it's chance of shooting it down begins to rapidly decline with every bit of velocity over the speed limit. Any projectiles going above 327 mu/tic (357 m/s) are impossible to stop. For example, the APS can block bullets, but not always, is even less likely to block HEAT shells, and will never be able to stop an incoming APFSDS dart.
 
 #### Soft-kill APS
+(Add image ? Not sure how to exactly depict this)
+
+In addition, the tank also has a [[soft-kill APS|https://en.wikipedia.org/wiki/Active_protection_system#Soft-kill_measures]], which can disrupt any enemy homing projectiles in front of the tanks' turret, within a 1024 MU radius. Causing them to begin flying in random directions and crashing. Including ATGMS.
 
 ## Projectile deflection
 
