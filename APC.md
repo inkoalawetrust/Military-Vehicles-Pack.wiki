@@ -82,15 +82,11 @@ Vertical traverse: 30 degrees per second, AKA 12 seconds for a 360 turn, 0.85 de
 
 Class name: MVP_APCAutocannon
 
-This is the APCs’ autocannon turret, unlike the machine gun, it doesn’t fire anywhere near as fast, however, it fires HE 30mm shells, which do far more damage per shot than the 50cal bullets, and also have the additional effect of exploding on impact, causing further damage in a short area around them*.
-
-In addition to exploding on impact, the autocannon can also fire shells with programmable [proximity fuzes](https://en.wikipedia.org/wiki/Proximity_fuze). Which will perform an [airburst detonation](https://en.wikipedia.org/wiki/Air_burst) if the shell is within explosion range of its’ target, but manages to miss it instead of scoring a direct hit. The autocannon will only fire proximity shells if the target it is firing them at is a flying enemy that is not immune to blast damage (Like a Cyberdemon is, for example).
+This is the APCs’ autocannon turret, unlike the machine gun, it doesn’t fire anywhere near as fast, however, it fires HE 30mm shells, which do far more damage per shot than the 50cal bullets, and also have the additional effect of exploding on impact, causing further damage in a short area around them.
 
 When the shells collide with water, they produce liquid explosions that do the same damage as the ground and air explosions, however the liquid explosions have an even smaller damage radius. The autocannon shells are also noticeably slower than the dual MGs’ bullets. It has 450 health, and is the APC’s most accurate weapon.
 
 This turret design is also based on of the Lazar 3s’ turrets.
-
-*Shells that detonate in the air have a blast radius of 192 map units instead of 128.
 
 #### Turret Traverse:
 [These traverse rates are based on the Lazar 3s' 30mm autocannon turret.](https://www.yugoimport.com/en/products/land-forces/combat-and-non-combat-vehicles-and-upgrade-programs/wheeled-armored-vehicles/lazar-3)
