@@ -19,13 +19,18 @@ The real world equivalent of this damage type is a 30mm autocannon shell, like t
 Used by the rifle rounds (MVP_RifleBullet) fired by the smaller machine guns mounted on vehicles, such as the machine gun mounted on top of the APCs' autocannon turret. In the future the MarineRifle and MarineHMG damage types will likely be replaced with SmallRifleBullet (5.56mm NATO) and LargeRifleBullet (12.7m NATO) types. To be more agnostic name wise.
 
 The real world equivalent of this damage type is the 7.62mm NATO round.
+
+> NOTE: Since I plan to eventually rewrite the Smart Marines, these marine damage types will eventually be replaced with more generically named ones.
 #### MarineGrenade
 The damage type used by the SmartMarines' grenades.
 #### MarineRifle
 The damage type used by the hitscan attack of the marines' rifles. Since small vehicle MGs fire more damaging bullets, this is assumed to be 5.56mm rounds. Like the ones used on the M4 Carbine.
 #### MarineHMG
 The damage type used by the bullets fired by the turret emplacements in the Smart Marine mod, which marines and players can use. Also used in the MVP for the large machine gun weapons like the turrets' machine gun turret. This is assumed to be the 12.7mm/.50 BMG round. And the large bullet round.
-
+#### Shell
+The damage type used by the [[tanks|Main Battle Tank]]' HEAT shell. And the generic MVP damage type for large artillery shells.
+### APShell
+The damage type used by the tanks' APFSDS shell.
 # Default damage factors
 
 All damage: 0.9x
@@ -53,3 +58,6 @@ Disintegrate: 1.5x
 Railgun: 2.0x
 
 Falling: 1.25x
+
+MarineHMG: 0.8x
+MarineGrenade/MarineRifle: 0.7x
