@@ -1,7 +1,7 @@
 > NOTE: It is HEAVILY recommended that you use this mod along with the latest version of my [Smart Marines](https://github.com/inkoalawetrust/Smart-Marines) mod, which the MVP explicitly supports and uses, if you don’t, then marine spawning vehicles will fall back to using the awful default ZDoom marines instead. Do NOT report any bugs that involve not loading the MVP along with the marines.
 ***
 
-Welcome to the Military Vehicles Pack wiki. This wiki contains the documentation for the MVP, with stats and information on what each vehicle can do. ALong with other information like common features. The mod requires the [KAI library](https://github.com/inkoalawetrust/KAI) to run, so it's recommended you load one of the KAI releases before the MVP in your load order.
+Welcome to the Military Vehicles Pack wiki. This wiki contains the documentation for the MVP, with stats and information on what each vehicle can do. ALong with other information like common features. The mod requires the [KAI library](https://github.com/inkoalawetrust/KAI) to run, so it's recommended you load whichever the latest KAI release is before the MVP in your load order.
 
 ## How to use the vehicles:
 To use the vehicles, load them as a resource in [Ultimate Doom Builder](https://forum.zdoom.org/viewtopic.php?t=66745), make sure to also load GZDoom’s gzdoom.pk3 file as a resource as well, and to check the “Exclude this resource from testing parameters” checkbox. Also make sure to include the version of the KAI library specified for whichever release you are using, this is usually going to be the latest MVP + latest KAI.
@@ -132,7 +132,13 @@ A large unarmed and unarmored transport truck. It has no weapons of its' own, an
 ## [[APC]]
 <img src="https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/WikiFiles/APC%20Spin.gif" alt="drawing" width="600"/>
 
-The strongest vehicle in the pack so far, and the first one to have an actual weapon. It is much more durable than the Army Car and Truck, can carry up to 8 marines. And can also optionally be equipped with a dual machine gun or autocannon turret, the latter having a smaller independent MG attached to it.
+An armored troop transport, and the first vehicle in the pack to have an actual weapon. It is much more durable than the Army Car and Truck, can carry up to 8 marines. And can also optionally be equipped with a dual machine gun or autocannon turret, the latter having a smaller independent MG attached to it.
+
+## [[Main Battle Tank]]
+TODO: Add a render here.
+
+The most powerful vehicle in the MVP. It has a 130mm main gun (With several ammo types it switches between) and a 7.62mm coaxial machine gun. Can run over enemies and push obstacles out of the way. Take hull down positions and deploy smoke screens. And can be optionally equipped with a remote weapon station and 2 active protection systems. It also includes 3 extra, weaker variants, with different roles and abilities. As of 29/8/2023, only the SPAAG variant has been coded.
+
 ## [[Di-Cokka]]
 <img src="https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/WikiFiles/Di-Cokka%20Spin.gif" alt="drawing" width="600"/>
 
