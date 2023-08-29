@@ -36,3 +36,37 @@ Editor number: 17016
 
 ### Description
 TODO: Write the rest of the article.
+
+### Shell types
+The tanks' turret has several ammunition types it can switch between. Which also make it adjust it's target prediction based on the current rounds' velocity.
+
+#### HEAT
+(Add in-universe description, followed by in-game explanation)
+##### Conditions
+(When does the tank pick this)
+#### APFSDS
+Ditto
+##### Conditions
+#### ATGM
+Ditto
+##### Conditions
+
+### Remote weapon stations
+The tank has two optional remote weapon stations that can be attached to the turret using the User_RWS variable.
+
+### Defenses
+In addition to all its' attacks, the tank also has 4 different methods for defending itself.
+
+#### Smokescreens
+
+#### Hull down
+
+#### Hard-kill APS
+
+#### Soft-kill APS
+
+## Projectile deflection
+
+## See also
+- [[SPAAG]]
+- (Add links to other tank variants in the future.)
