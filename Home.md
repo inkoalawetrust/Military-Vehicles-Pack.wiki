@@ -10,6 +10,10 @@ To use the user variables included with the vehicles, [follow this guide](https:
 The mod contains two debug CVARs, that can be used to make all spawned monsters able to see and attack friendly monsters on sight. These variables are:
 * MVP_Debug_SeeFriendlyMonsters: If true, it turns on the [+SEEFRIENDLYMONSTERS](https://zdoom.org/wiki/Actor_flags#SEEFRIENDLYMONSTERS) flag for all monsters spawned that do not already have it on.
 * MVP_Debug_SeeFriendlyMonsters_Range: The range (In chunks of 128 map units) in which hostile monsters with the aforementioned flag can see friendly monsters. The default is 10, which is also the default value of the [FriendlySeeBlocks](https://zdoom.org/wiki/Actor_properties#FriendlySeeBlocks) property. Setting this to -1 will keep the property to whatever value is specified in the actor.
+## Global mod changes
+The MVP adds the [[+DOSHADOWBLOCK|https://zdoom.org/wiki/Actor_flags#DOSHADOWBLOCK]] flag to any monster spawned that doesn't already have the flag, as long as they don't also spawn with the ability to see through shadow-related flags. Or already have the flag on. If there's over 2000 total monsters on the map, any other monsters from that point on will not have the flag. Actors that are like Lost Souls are also ignored, that being, actors that spawn with +FLOAT and the +SKULLFLY or +RETARGETAFTERSLAM flags. This allows vanilla andother custom monsters to be affected by vehicle smokescreens, such as the [[tanks'|Main Battle Tank]].
+
+If this is causing too much lag, you can disable this feature by turning on the MVP_Disable_DoShadowBlock CVAR.
 
 # Shared features
 These are features shared by all or most vehicles:
@@ -19,8 +23,7 @@ These are features shared by all or most vehicles:
 * Static props of each vehicle, usually with empty, destroyed, and gibbed variants.
 * Vehicles will produce smoke when they are low on enough on health, which is a visual indicator along with being cool. Works on NPC and prop vehicles.
 * Vehicles generate warning zones when they are about to fire, are burning wrecks, ramming, etc. That warn marines to get out of the way if appropriate.
-* 
-* 
+
 ## [[A radio that can order around friendly marines and vehicles.|Radio]]
 https://github.com/inkoalawetrust/Military-Vehicles-Pack/assets/56005600/623f90c1-cf2c-4f71-948a-e5189a246227
 
