@@ -59,12 +59,10 @@ In addition to all its' attacks, the tank also has 4 different methods for defen
 
 #### Smokescreens
 (Add image)
-If the tank determines it is in too great of a danger, it will deploy a temporary smoke screen for a few seconds and stay in place. Which will make it harder for enemies to aim at both the tank [[and any actors trying to aim through the smoke|https://zdoom.org/wiki/Actor_flags#DOSHADOWBLOCK]]*.
+If the tank determines it is in too great of a danger, it will deploy a temporary smoke screen for a few seconds and stay in place. Which will make it harder for enemies to aim at both the tank [[and any actors trying to aim through the smoke|https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki#global-mod-changes]]*.
 
 ##### Conditions
 The tank decides to deploy smoke based on how overall dangerous enemies around the hulls' target (Or if it has none, the hull itself) are. In addition, it becomes extra likely to deploy smoke if the hulls' target is extra dangerous. If -fastmonsters is on, it becomes even more overall likely to deploy smoke, since fast projectiles are more dangerous.
-
-*The MVP adds the flag to any monster spawned that doesn't already have the flag, as long as they don't also spawn with the ability to see through shadow-related flags. Or already have the flag on. If there's over 2000 total monsters on the map, any other monsters from that point on will not have the flag. Actors that are like Lost Souls are also ignored, that being, actors that spawn with +FLOAT and the +SKULLFLY or +RETARGETAFTERSLAM flags. This allows even vanilla or other custom monsters to be affected by smokescreens.
 
 #### Hull down
 (Add image)
