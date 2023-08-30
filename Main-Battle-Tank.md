@@ -30,6 +30,7 @@ Editor number: 17016
 * MarineGrenade: 0.55x
 * MarineRifle: 0.5x
 * Autocannon: 0.25x
+* Shrapnel: 0.2x
 * RifleBullet: 0.1x
 * Missile: 0.7x
 * AntiAir: 0.3x
