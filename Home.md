@@ -138,7 +138,7 @@ A large unarmed and unarmored transport truck. It has no weapons of its' own, an
 An armored troop transport, and the first vehicle in the pack to have an actual weapon. It is much more durable than the Army Car and Truck, can carry up to 8 marines. And can also optionally be equipped with a dual machine gun or autocannon turret, the latter having a smaller independent MG attached to it.
 
 ## [[Main Battle Tank]]
-TODO: Add a render here.
+<img src="https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/WikiFiles/MBT%20Spin.gif" alt="drawing" width="600"/>
 
 The most powerful vehicle in the MVP. It has a 130mm main gun (With several ammo types it switches between) and a 7.62mm coaxial machine gun. Can run over enemies and push obstacles out of the way. Take hull down positions and deploy smoke screens. And can be optionally equipped with a remote weapon station and 2 active protection systems. It also includes 3 extra, weaker variants, with different roles and abilities. As of 29/8/2023, only the SPAAG variant has been coded.
 
