@@ -48,13 +48,17 @@ The tanks' turret has several ammunition types it can switch between. Which also
 
 #### HEAT
 Damage: 600-1000 on impact, 1200 damage on the ground - 1500 damage in the air, both with a range of 512 MU (16 meters), 1000 damage with a range of 384 MU (12 meters) on liquids.
+
 Speed: 300 mu/tic (328.1 m/s, Mach 0.96), 350 mu/tic with fast monsters (382.8 m/s, Mach 1.12)
+
 The HEAT shell is the tanks' most basic ammo type. In real life, it's a giant shaped charge, but for the purposes of gameplay and variety. It acts like your generic explosive video game tank shell.
 ##### Conditions
 The tank generally fires HEAT at crowds of enemies, and any enemy with a [[threat level at or above THREAT_NORMAL|https://github.com/inkoalawetrust/KAI/wiki/AssessThreatLevel%28%29#threat-levels]]. But that isn't strong enough to warrant an APFSDS round. In addition, it also has a very small change to fire an ATGM instead, for variety.
 #### APFSDS
 Damage: A flat rate of 2500 damage for each actor perforated.
+
 Speed: 400 mu/tic (437.5 m/s, Mach 1.28), 500 mu/tic with fast monsters (546.8 m/s, Mach 1.6)
+
 > The APFSDS round is a specialized 130mm munition used by the M6-X series tanks, primarily against heavily armored targets like enemy armored vehicles. The latest model of the dart has a length of ~1000mm, as opposed to the older 616mm penetrator fired by the M6's older 120mm cannon. The dart comes in both tungsten and depleted uranium models - the former is largely used in export versions of the round, and offers overall inferior (But still very good) penetration, while the latter has better penetration, and also produces pyrophoric effects, providing the additional benefit of potentially igniting the fuel and/or ammo of enemy vehicles.
 
 The APFSDS round is the tanks' main round for very powerful enemies (With a threat level at or higher than the tanks' own, which is THREAT_VERYDANGEROUS), such as [[APCs|APC]], enemies tanks, bosses like Cyberdemons, and invulnerable players. In addition, the vehicle searches around its' target for powerful enemies, and is biased towards attacking them, for which it uses this round. For example, if the tank targets a Mancubus, but a Cyberdemon is behind him, it will instead focus on the Cyberdermon.
@@ -67,6 +71,7 @@ That being said, the APFSDS round can be stopped and shattered when fired agains
 ##### Conditions
 #### ATGM
 Speed: 80 mu/tic (87.5 m/s, Mach 0.25), scales up to 100 mu/tic (109 m/s, Mach 0.32) once the rocket ignites, flat 120 mu/tic (131 m/s, Mach 0.38) speed with fast monsters.
+
 Damage: 500-800 impact damage, 1000 damage with a range of 448 MU (14 meters) on the ground, 1150 damage with a range of 512 MU (16 meters) in the air, 600 damage with a range of 256 MU (8 meters) on liquids.
 
 > The RCAT ATGM was developed in 2018 as a replacement to the aging AP-06 ATGM. The base version has [[SACLOS|https://en.wikipedia.org/wiki/Semi-automatic_command_to_line_of_sight]] guidance, with an optional 18000Ǭ upgrade that adds fire-and forget functionality. The RCAT also has an optional upgrade that allows it to hit targets with a [[plunging fire|https://en.wikipedia.org/wiki/Plunging_fire]] profile instead of direct impact. The stock HEAT warhead has an RHE penetration of 1000mm. There are two major versions of the missile. A normal shoulder fired or tripod-mounted version, and a special gun-launched version, fired from the M6V3s' 130mm main gun.
