@@ -36,25 +36,61 @@ Editor number: 17016
 * AntiAir: 0.3x
 
 ### Description
-TODO: Write the rest of the article.
+> The M6V3-EX is the latest variant of the M6 main battle tank. The biggest new feature of the -EX variant is the inclusion of two active protection systems. For stopping enemy anti tank weapons before they hit, even if detected. The M6V3 is armed with a 130mm smoothbore that can fire several types of ammunition based on the mission and situation, and can be mounted with a remote weapon station in addition to the coaxial machine gun, allowing the crew to fire from the safety of the tanks' interior.
+
+The MBT is the most powerful vehicle in the MVP. It can dish out damage just as well as it can soak it, being armed with a cannon that fires incredibly damaging shells depending on the target, or group of targets it is firing at. And a coaxial machine gun that it can fire between main gun reloads, and at very weak monsters. The tank can also attack by deliberately running over enemies, particularly melee-only enemies like Pinkies. It can also deploy smokescreens when in danger and take cover behind level geometry. It can also optionally be equipped with remote weapon stations to increase its' firepower, and active protection systems to stop incoming enemy projectiles from hitting the tank. When it retreats, it does so by actually reversing away, while also avoiding colliding with any obstacle behind it, as opposed to the rest of the MVP vehicles that simply turn around and drive away. It can even push thrustable obstacles out of the way as it drives around.
+
+### Running over enemies
+In addition to all of its' firepower, the tank chassis has the ability to deliberately run over enemies as an attack, along with being able to push obstacles out of the way (And crush them if they are destructible). It mostly sticks to running over melee-only enemies like Pinkies, and will avoid running over any enemies when it has less than 1000 health, opting to retreat instead since it can't afford to take any more damage.
 
 ### Shell types
-The tanks' turret has several ammunition types it can switch between. Which also make it adjust it's target prediction based on the current rounds' velocity.
+The tanks' turret has several ammunition types it can switch between. Which also make it adjust it's target prediction based on the current rounds' velocity. During the 2 second pre-firing delay, the tank picks an ammunition type to use several times before firing, during this delay, it will also readjust it's target prediction to face the target correctly, since every shell type has different velocities to account for.
 
 #### HEAT
-(Add in-universe descriptions, followed by in-game explanations)
+Damage: 600-1000 on impact, 1200 damage on the ground - 1500 damage in the air, both with a range of 512 MU (16 meters), 1000 damage with a range of 384 MU (12 meters) on liquids.
+Speed: 300 mu/tic (328.1 m/s, Mach 0.96), 350 mu/tic with fast monsters (382.8 m/s, Mach 1.12)
+The HEAT shell is the tanks' most basic ammo type. In real life, it's a giant shaped charge, but for the purposes of gameplay and variety. It acts like your generic explosive video game tank shell.
 ##### Conditions
-(When does the tank pick this)
+The tank generally fires HEAT at crowds of enemies, and any enemy with a [[threat level at or above THREAT_NORMAL|https://github.com/inkoalawetrust/KAI/wiki/AssessThreatLevel%28%29#threat-levels]]. But that isn't strong enough to warrant an APFSDS round. In addition, it also has a very small change to fire an ATGM instead, for variety.
 #### APFSDS
-Ditto
+Damage: A flat rate of 2500 damage for each actor perforated.
+Speed: 400 mu/tic (437.5 m/s, Mach 1.28), 500 mu/tic with fast monsters (546.8 m/s, Mach 1.6)
+> The APFSDS round is a specialized 130mm munition used by the M6-X series tanks, primarily against heavily armored targets like enemy armored vehicles. The latest model of the dart has a length of ~1000mm, as opposed to the older 616mm penetrator fired by the M6's older 120mm cannon. The dart comes in both tungsten and depleted uranium models - the former is largely used in export versions of the round, and offers overall inferior (But still very good) penetration, while the latter has better penetration, and also produces pyrophoric effects, providing the additional benefit of potentially igniting the fuel and/or ammo of enemy vehicles.
+
+The APFSDS round is the tanks' main round for very powerful enemies (With a threat level at or higher than the tanks' own, which is THREAT_VERYDANGEROUS), such as [[APCs|APC]], enemies tanks, bosses like Cyberdemons, and invulnerable players. In addition, the vehicle searches around its' target for powerful enemies, and is biased towards attacking them, for which it uses this round. For example, if the tank targets a Mancubus, but a Cyberdemon is behind him, it will instead focus on the Cyberdermon.
+
+Like with HEAT, the tank also has a super low chance of firing an ATGM instead of APFSDS.
+
+The APFSDS round can also penetrate through 32 actors, doing 2500 damage on each actor, it also has the special ability of being able to kill players in standard god or buddha mode, and kill [[+INVULNERABLE|https://zdoom.org/wiki/Actor_flags#INVULNERABLE]] actors (Be it NPCs or player pawns with the flag, such as when under the invulnerability powerup). This bypassing of standard invulnerability (Which is only foiled by 1000000+ damage) is used to enforce the vanilla damage cap of 1000+ damage being able to kill invulnerable players.
+That being said, the APFSDS round can be stopped and shattered when fired against players in ultimate god mode or [[+NODAMAGE|https://zdoom.org/wiki/Actor_flags#NODAMAGE]], however the tank will still try firing APFSDS at such actors.
+
 ##### Conditions
 #### ATGM
-Ditto
+Speed: 80 mu/tic (87.5 m/s, Mach 0.25), scales up to 100 mu/tic (109 m/s, Mach 0.32) once the rocket ignites, flat 120 mu/tic (131 m/s, Mach 0.38) speed with fast monsters.
+Damage: 500-800 impact damage, 1000 damage with a range of 448 MU (14 meters) on the ground, 1150 damage with a range of 512 MU (16 meters) in the air, 600 damage with a range of 256 MU (8 meters) on liquids.
+
+> The RCAT ATGM was developed in 2018 as a replacement to the aging AP-06 ATGM. The base version has [[SACLOS|https://en.wikipedia.org/wiki/Semi-automatic_command_to_line_of_sight]] guidance, with an optional 18000Ǭ upgrade that adds fire-and forget functionality. The RCAT also has an optional upgrade that allows it to hit targets with a [[plunging fire|https://en.wikipedia.org/wiki/Plunging_fire]] profile instead of direct impact. The stock HEAT warhead has an RHE penetration of 1000mm. There are two major versions of the missile. A normal shoulder fired or tripod-mounted version, and a special gun-launched version, fired from the M6V3s' 130mm main gun.
+
+The ATGM is a homing missile fired by the tank at distant and/or fast enemies. It is the tanks' slowest projectile, but can track enemies for up 5.5 seconds after the initial half second delay before the rocket motor fires. It slowly gains speed as the motor runs, and once the 5.5 second window is over, runs out of fuel and only becomes able to glide towards its' target.
+
 ##### Conditions
+The tank primarily fires the missile at crowds of enemies, as an alternative to the HEAT round. But also fires it at targets further than 8192 MU (256 meter) with a speed faster than 25, or actors with a speed at or above 50, at any range. It also fires the missile at targets further than 14000 MU (437 meters), at the edge of the tanks' maximum range. The APFSDS round take precedence over the ATGM however, so if the target is very strong, it might pick that instead.
+
+In addition to the standard decision code, there's an overall small chance that the tank will fire a missile regardless of the shell type picked. For variety, and due to how rare firing a missile would otherwise be.
 
 ### Remote weapon stations
 ![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/WikiFiles/RWS.png)
 The tank has two optional remote weapon stations that can be attached to the turret using the User_RWS variable.
+
+#### Machine gun
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/WikiFiles/50%20cal%20RWS.png)
+
+This remote weapon station consists of a single .50 cal machine gun, which acts like a single barrel version of the APCs' [[MG turret|APC#machine-gun-turret]], and fires the exact same ammo type, allowing it to do dozens of hitpoints of damage per hit, and perforate multiple actors per shot. It's based on the [[Serbian M20 RWS|https://www.yugoimport.com/sites/default/files/documents/2022-09/M20%20RCWS%20with%2012.7%20HMG.pdf]].
+
+#### Minigun
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/WikiFiles/Minigun%20RWS.png)
+
+This remote weapon station consists of triple barreled minigun. It fires the same 7.62mm rounds that the [[APCs small machine gun|APC#small-machine-gun]] does, but of course fires them far faster. It starts off with a firing rate of 420 RPM, and as it fires more and more, rises up to a more realistic fire rate of 1050 RPM, at which point it's threat level is also increased from THREAT_ABOVENORMAL to THREAT_DANGEROUS. When it's not firing, it will begun un-revving and revert to its' base fire rate of 420 RPM over time if it doesn't begin shooting again soon. This RWS is primarily useful for painlocking powerful enemies than it is at mowing down crowds, ironically enough (Unless they are super weak like former humans). This weapon is based on the [[American GAU-19 gatling gun|https://en.wikipedia.org/wiki/GAU-19]].
 
 ### Defenses
 In addition to all its' attacks, the tank also has 4 different methods for defending itself.
@@ -90,6 +126,39 @@ The hard-kill APS can shoot down any projectile with a [[velocity|https://zdoom.
 In addition, the tank also has a [[soft-kill APS|https://en.wikipedia.org/wiki/Active_protection_system#Soft-kill_measures]], which can disrupt any enemy homing projectiles in front of the tanks' turret, within a 1024 MU radius. Causing them to begin flying in random directions and crashing. Including ATGMS.
 
 ## Projectile deflection
+As you would expect, the MBT is effectively bulletproof from small arms fire.
+
+### 7.62mm bullets (MVP_RifleBullet):
+Deflection chance: Almost always deflects off the tank.
+
+Damage reduction: Deflected bullets only do 50-80% of the damage they would otherwise do.
+
+Velocity reduction: Deflected bullets lose about 0-30% of their original velocity.
+
+Spread: Deflected bullets have a very wide angle of spread (20 degree radius cone).
+
+### 12.7mm bullets (MVP_50CalBullet):
+Deflection chance: Almost always deflects off the tank.
+
+Damage reduction: Deflected bullets only do 60-80% of the damage they would otherwise do.
+
+Velocity reduction: Deflected bullets lose about 0-30% of their original velocity.
+
+Spread: Deflected bullets have a very wide angle of spread (20 degree radius cone).
+
+## User variables
+* User_FocusFire: If the tank is equipped with a RWS, it will not always attempt to pick a different target to attack than the tank.
+* User_Stationary: Makes the tank stay in place similar to the [[HECU tanks in Half-Life 1|https://combineoverwiki.net/wiki/M1A1_Abrams]].
+* User_CrushMode: Works similarly to the [[APCs' eponymous variable|APC#user-variables]], with the exception that it also handles how the tank deals with live enemies, not just corpses.
+* User_RWS: Which remote weapon station, if any, should the tank spawn with ? Values for the MG are "MG", "MachineGun", "MachineGun". And "Minigun" and "Gatling" for the minigun. You can also type in "Random" to spawn with one of the two randomly.
+* User_T72Mode: Replaces the M8V3-EX's bustle autoloader with a new revolutionary carousel autoloader/ejection system. And the transmission with a high quality Uralvagonzavod one. (Makes the tank reverse and half speed, and causes it to always trigger it's semi-rare turret toss gib death, even when killed normally.)
+* User_APSDelay: How many ticks of cooldown does the hard-kill APS have between shooting down projectiles ? Default is 0 which disables it entirely.
+* User_AltAPSDelay: Works like User_APSDelay, but for the soft-kill APS.
+* User_NoSmokescreen: The tank will not deploy smokescreens to conceal itself and others.
+* User_NoHullDown: The tank will not take cover behind level geometry when it can.
+
+## Props
+(TODO: Document the tank props, also if you are reading this, the "User_Turret" variable in the MBT prop can be use to swap the props' turret and health values to one of the other variants of the tank.)
 
 ## See also
 - [[SPAAG]]
