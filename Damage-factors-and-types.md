@@ -15,11 +15,10 @@ A generic damage type presumably used by at least some mods for grenade blasts. 
 Damage type used by autocannon projectiles (Like MVP_AutocannonShell), such as the ones fired by the APCs' autocannon. The direct impact of autocannon shells uses this type, while the resulting explosion itself, if any, uses _Explosive_.
 
 The real world equivalent of this damage type is a 30mm autocannon shell, like the ones used on the autocannon turrets of the Lazar 3, which the APC is based on. Perhaps in the future I could add a SmallAutocannon (20/25mm) and LargeAutocannon (37mm) damage type.
-#### RifleBullet
-Used by the rifle rounds (MVP_RifleBullet) fired by the smaller machine guns mounted on vehicles, such as the machine gun mounted on top of the APCs' autocannon turret. In the future the MarineRifle and MarineHMG damage types will likely be replaced with SmallRifleBullet (5.56mm NATO) and LargeRifleBullet (12.7m NATO) types. To be more agnostic name wise.
+#### (Small/Large)RifleBullet
+_RifleBullet_ is used by the rifle rounds (MVP_RifleBullet) fired by the smaller machine guns mounted on vehicles, such as the machine gun mounted on top of the APCs' autocannon turret. And is assumed to be 7.62mm. _SmallRifleBullet_ is used by the new Smart Marines, and is 5.56mm. And _LargeRifleBullet_ is used by MVP_50CalBullet, and is obviously a 12.7mm round.
 
-The real world equivalent of this damage type is the 7.62mm NATO round.
-
+### Old marine damage types
 > NOTE: Since I plan to eventually rewrite the Smart Marines, these marine damage types will eventually be replaced with more generically named ones.
 #### MarineGrenade
 The damage type used by the SmartMarines' grenades.
