@@ -27,7 +27,7 @@ These are features shared by all or most vehicles:
 ## [[A radio that can order around friendly marines and vehicles.|Radio]]
 https://github.com/inkoalawetrust/Military-Vehicles-Pack/assets/56005600/623f90c1-cf2c-4f71-948a-e5189a246227
 
-The MVP includes a radio item that can be used to order vehicles and marines to stay still, follow the player, or wander around. Currently it doesn't work with marines until I rewrite them to use the KAI library, and hopefully exorcise the curse cast on them.
+The MVP includes a radio item that can be used to order both vehicles and marines to stay still, follow the player, or wander around.
 ## Staying away from enemies.
 https://github.com/inkoalawetrust/Military-Vehicles-Pack/assets/56005600/3e2954d0-aa65-4dff-a61b-06281a56e0e1
 
