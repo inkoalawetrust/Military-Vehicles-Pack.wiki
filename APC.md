@@ -48,6 +48,7 @@ Velocity reduction: Deflected bullets lose about 0-30% of their original velocit
 Spread: Deflected bullets have a fairly wide angle of spread when hitting the APC.
 
 ### User variables
+[[See also|Shared-vehicle-user-variables#general-user-variables]]
 * User_MarineAmount: The amount of marines the APC carries, default is 8.
 * User_CrushMode: How corpse crushing is handled, the default is 0, which makes it actively seek out nearby corpses to crush. -1 turns off all crushing entirely, and 1 makes it only crush corpses it happens to run over.
 * User_Turret: This variable is special in that it is a case insensitive string variable, so that you can specify which of the two turrets you want the APC to spawn with, to use the machine gun turret you can type in “MG”, “Machine Gun”, or “MachineGun”, for the autocannon turret, just type “Autocannon”.
@@ -130,6 +131,7 @@ Editor number: 17011
 This is the prop version of the APC after it is killed normally. Unlike the wrecks of the last two vehicles, this one has a lot more going on besides being a static inanimate prop. Such as being able to choose if it should burn at all, or burn with the doors and hatches open. And can also have destroyed turrets attached to it.
 
 #### User variables:
+[[See also|Shared-vehicle-user-variables#prop-user-variables]]
 * User_WreckState: The state the wreck is in, this is a number, so it supports the following values:
     - 0: The APC wreck is totally burnt out and inert. This is the default.
     - 1: The APC wreck is burning with its’ doors and hatches closed.
