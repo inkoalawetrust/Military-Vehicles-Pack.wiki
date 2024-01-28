@@ -44,6 +44,9 @@ The MBT is the most powerful vehicle in the MVP. It can dish out damage just as 
 In addition to all of its' firepower, the tank chassis has the ability to deliberately run over enemies as an attack, along with being able to push obstacles out of the way (And crush them if they are destructible). It mostly sticks to running over melee-only enemies like Pinkies, and will avoid running over any enemies when it has less than 1000 health, opting to retreat instead since it can't afford to take any more damage.
 
 ### Shell types
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/WikiFiles/Tank%20Projectiles.png)
+(The thermobaric rocket isn't something the MBT itself fires.)
+
 The tanks' turret has several ammunition types it can switch between. Which also make it adjust it's target prediction based on the current rounds' velocity. During the 2 second pre-firing delay, the tank picks an ammunition type to use several times before firing, during this delay, it will also readjust it's target prediction to face the target correctly, since every shell type has different velocities to account for.
 
 #### HEAT
@@ -65,8 +68,8 @@ The APFSDS round is the tanks' main round for very powerful enemies (With a thre
 
 Like with HEAT, the tank also has a super low chance of firing an ATGM instead of APFSDS.
 
-The APFSDS round can also penetrate through 32 actors, doing 2500 damage on each actor, it also has the special ability of being able to kill players in standard god or buddha mode, and kill [[+INVULNERABLE|https://zdoom.org/wiki/Actor_flags#INVULNERABLE]] actors (Be it NPCs or player pawns with the flag, such as when under the invulnerability powerup). This bypassing of standard invulnerability (Which is only foiled by 1000000+ damage) is used to enforce the vanilla damage cap of 1000+ damage being able to kill invulnerable players.
-That being said, the APFSDS round can be stopped and shattered when fired against players in ultimate god mode or [[+NODAMAGE|https://zdoom.org/wiki/Actor_flags#NODAMAGE]], however the tank will still try firing APFSDS at such actors.
+The APFSDS round can also penetrate through 32 actors, doing 2500 damage on each actor, it also has the special ability of being able to kill players in standard god or buddha mode, and kill [[+INVULNERABLE|https://zdoom.org/wiki/Actor_flags#INVULNERABLE]] actors (Be it NPCs or player pawns with the flag, such as when under the invulnerability powerup). This bypassing of standard invulnerability (Which is only foiled by 1000000+ damage in ZDoom) is used to enforce the vanilla damage cap of 1000+ damage being able to kill invulnerable players.
+That being said, the APFSDS round can be stopped and shattered when fired against players in ultimate god mode or actors with the [[+NODAMAGE|https://zdoom.org/wiki/Actor_flags#NODAMAGE]] flag, however the tank will still try firing APFSDS at such actors.
 
 ##### Conditions
 #### ATGM
@@ -76,7 +79,7 @@ Damage: 500-800 impact damage, 1000 damage with a range of 448 MU (14 meters) on
 
 > The RCAT ATGM was developed in 2018 as a replacement to the aging AP-06 ATGM. The base version has [[SACLOS|https://en.wikipedia.org/wiki/Semi-automatic_command_to_line_of_sight]] guidance, with an optional 18000Ǭ upgrade that adds fire-and forget functionality. The RCAT also has an optional upgrade that allows it to hit targets with a [[plunging fire|https://en.wikipedia.org/wiki/Plunging_fire]] profile instead of direct impact. The stock HEAT warhead has an RHE penetration of 1000mm. There are two major versions of the missile. A normal shoulder fired or tripod-mounted version, and a special gun-launched version, fired from the M6V3s' 130mm main gun.
 
-The ATGM is a homing missile fired by the tank at distant and/or fast enemies. It is the tanks' slowest projectile, but can track enemies for up 5.5 seconds after the initial half second delay before the rocket motor fires. It slowly gains speed as the motor runs, and once the 5.5 second window is over, runs out of fuel and only becomes able to glide towards its' target.
+The ATGM is a homing missile fired by the tank at distant and/or fast enemies. It is the tanks' slowest projectile, but can track enemies for up to 5.5 seconds after the initial half second delay before the rocket motor fires. It slowly gains speed as the motor runs, and once the 5.5 second window is over, runs out of fuel and only becomes able to very slowly glide towards its' target.
 
 ##### Conditions
 The tank primarily fires the missile at crowds of enemies, as an alternative to the HEAT round. But also fires it at targets further than 8192 MU (256 meter) with a speed faster than 25, or actors with a speed at or above 50, at any range. It also fires the missile at targets further than 14000 MU (437 meters), at the edge of the tanks' maximum range. The APFSDS round take precedence over the ATGM however, so if the target is very strong, it might pick that instead.
@@ -152,19 +155,54 @@ Velocity reduction: Deflected bullets lose about 0-30% of their original velocit
 Spread: Deflected bullets have a very wide angle of spread (20 degree radius cone).
 
 ## User variables
+[[See also|Shared-vehicle-user-variables#general-user-variables]]
 * User_FocusFire: If the tank is equipped with a RWS, it will not always attempt to pick a different target to attack than the tank.
 * User_Stationary: Makes the tank stay in place similar to the [[HECU tanks in Half-Life 1|https://combineoverwiki.net/wiki/M1A1_Abrams]].
 * User_CrushMode: Works similarly to the [[APCs' eponymous variable|APC#user-variables]], with the exception that it also handles how the tank deals with live enemies, not just corpses.
 * User_RWS: Which remote weapon station, if any, should the tank spawn with ? Values for the MG are "MG", "MachineGun", "MachineGun". And "Minigun" and "Gatling" for the minigun. You can also type in "Random" to spawn with one of the two randomly.
-* User_T72Mode: Replaces the M8V3-EX's bustle autoloader with a new revolutionary carousel autoloader/ejection system. And the transmission with a high quality Uralvagonzavod one. (Makes the tank reverse and half speed, and causes it to always trigger it's semi-rare turret toss gib death, even when killed normally.)
+* User_T72Mode: Replaces the M8V3-EX's bustle autoloader with a new revolutionary carousel autoloader/ejection system. And the transmission with a high quality Uralvagonzavod one. (Makes the tank reverse and half speed, and causes it to always trigger its semi-rare turret toss gib death, even when killed normally.)
 * User_APSDelay: How many ticks of cooldown does the hard-kill APS have between shooting down projectiles ? Default is 0 which disables it entirely.
 * User_AltAPSDelay: Works like User_APSDelay, but for the soft-kill APS.
 * User_NoSmokescreen: The tank will not deploy smokescreens to conceal itself and others.
 * User_NoHullDown: The tank will not take cover behind level geometry when it can.
 
 ## Props
-(TODO: Document the tank props, also if you are reading this, the "User_Turret" variable in the MBT prop can be use to swap the props' turret and health values to one of the other variants of the tank.)
+### Main Battle Tank (Prop)
+
+Class name: MVP_MBTProp
+
+Editor number: 17017
+
+This is the prop version of the MBT, like the other vehicle props, it's just a decoration. More info on the user variables section.
+
+### Main Battle Tank (Wreck)
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/MBT/Dead/MBTD%5D2.png)
+
+Class name: MVP_MBTWreck
+
+Editor number: 17018
+
+This is the wreck version of the MBT, unlike the other vehicle wrecks, this one is special, as the User_Turret variable can entirely change the wrecks' type to one of the tanks' other variants, so that there's no separate wreck actors for each tank type. More info on the user variables section.
+
+### Main Battle Tank (Ruin)
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/MBT/Dead/MBTDX2.png)
+
+Class name: MVP_MBTRuin
+
+Editor number: 17019
+
+This is the ruin version of the tank. It's only user variable is User_HasAltHull, which changes if the destroyed hull has its' side skirts on or off.
+
+### User variables
+[[See also|Shared-vehicle-user-variables#prop-user-variables]]
+* User_Turret: This is a special user variable for the MBT wreck, as it can entirely change the tanks' type, so that there's no need for different wreck actors for each variant. All the turret variants are "Standard"/"MBT" for the MBT, "SPAAG"/"Anti-Ait"/"AA"/[["Gepard"|https://en.wikipedia.org/wiki/Flakpanzer_Gepard]] for the AA gun, "Artillery"/[["TOS-1"|https://en.wikipedia.org/wiki/TOS-1]]/"Missile" for the MLRS, and [["BMPT"/"Terminator"|https://en.wikipedia.org/wiki/BMPT_Terminator]] for the BMPT variant.
+* User_RWS: Like on the NPC tank, it specifies what RWS to spawn for both the wreck and prop tanks, for the latter, it only works on the MBT wreck type.
+* User_RWSAngle, User_RWSPitch: These variables are used to manually adjust the RWS' angle and pitch respectively. If either are set to -1, a random angle or pitch will be picked.
+* User_TurretAngle, User_TurretPitch: Works exactly as the RWS variables, but for the turret itself, and also for any tank wreck type.
+* User_Burning: Used by the wreck. If enabled, fire will come out of the back of the turret, mostly just useful for the MBT wreck type.
+* User_Lowered: Used by the prop for the SPAAG type. If on, the SPAAG's radar will spawn lowered.
+* User_HasAltHull: Used by the ruined prop. If on it will remove the hulls' skirts, like how it appears for the SPAAG and MLRS variants of the tank.
 
 ## See also
 - [[SPAAG]]
-- (Add links to other tank variants in the future.)
+- [[BMPT]]
