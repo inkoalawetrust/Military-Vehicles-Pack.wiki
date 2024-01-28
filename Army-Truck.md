@@ -33,9 +33,11 @@ The truck is also totally unarmed. However, it is able to deploy 14 marines that
 The design of the truck is based on [the Ural-5323](https://en.wikipedia.org/wiki/Ural-5323).
 
 ### User variables
+[[See also|Shared-vehicle-user-variables#general-user-variables]]
 * User_MarineAmount: The amount of marines in the Truck, by default it carries 14 marines. This user variable can also be manually replenished with [SetUserVariable](https://zdoom.org/wiki/SetUserVariable), to give the Truck more marines to drop.
 * User_Ramming: Enables the trucks’ optional ability to run over enemies, when ramming, the truck loses momentum based on the mass property of the object it hit, and multiplies its impact damage by how fast it hits. If the truck hits an ally, it will only push them out of the way. Marines (Both enemy and friendly ones.) will run away from the truck once it starts charging and approaches them.
 #### Props
+[[See also|Shared-vehicle-user-variables#prop-user-variables]]
 * User_OpenBackDoor: Used by the non-destroyed truck prop, opens the trucks’ back door.
 * User_SpawnFlames: Used by the gibbed truck prop, makes the wreck come with pre-spawned flames that last indefinitely.
 
