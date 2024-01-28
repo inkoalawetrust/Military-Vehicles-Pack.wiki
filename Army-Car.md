@@ -41,11 +41,13 @@ If the car is patrolling, and is also set to not follow any enemies it finds, th
 
 The most unique feature of the Army Car, is that it has the ability to carry supplies that the player can use, those can include ammunition, health, and armor. To get supplies from an Army Car, you can simply walk up to it and press use, which will also make the car pause for two seconds so you don’t have to chase it around. You cannot use supplies from enemy cars.
 ### User variables
-* User_NoMarines; The car spawns with no marines to drop.
+[[See also|Shared-vehicle-user-variables#general-user-variables]]
+* User_NoMarines: The car spawns with no marines to drop.
 * User_PainRay: Enables the optional pain ray turret for the car.
 * User_SupplyType: What type of supplies the car can drop, default types include Ammo/Ammunition (50 clip ammo, 8 shotgun shells, and 1 rocket), Health/First Aid/FirstAid (Gives 25 HP, goes up to 100 max.), and Armor (Gives a set of vanilla Green Armor).  An empty SupplyType field or one with “None” set as the type, makes the car go back to having a closed trunk.
 * User_SupplyAmount: How many times the player can press use on the car before it runs out of supplies, this can be used to change how many supplies the car carries. Default is 5.
 #### Props
+[[See also|Shared-vehicle-user-variables#prop-user-variables]]
 * User_PainRay: Spawns the unused pain ray on top of the car.
 * User_TurretAngle: Specifies the exact angle of the pain ray on top of the car, positive values shift it to the right, negative ones to the left. Setting the angle to -1 will make the pain ray rotate at a random angle relative to the car upon spawning.
 * User_OpenDoors: Makes the empty cars’ doors visibly open, can be dynamically changed with SetUserVariable() to open and close the doors.
