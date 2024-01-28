@@ -173,7 +173,7 @@ Class name: MVP_MBTProp
 
 Editor number: 17017
 
-This is the prop version of the MBT, like the other vehicle props, it's just a decoration. More info on the user variables section.
+This is the prop version of the MBT, like the other vehicle props, it's just a decoration, unlike the other vehicle props, this one is special, as the User_Turret variable can entirely change the tanks' type to one of its other variants, so that there's no separate prop actors for each tank type. More info on the user variables section.
 
 ### Main Battle Tank (Wreck)
 ![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/MBT/Dead/MBTD%5D2.png)
