@@ -37,6 +37,7 @@ Horizontal traverse: 25 degrees per second, AKA 14.4 seconds for a 360 turn, 0.7
 Vertical traverse: 25 degrees per second, AKA 14.4 seconds for a 360 turn, 0.7 degrees per tick
 
 ### User variables
+[[See also|Shared-vehicle-user-variables#general-user-variables]]
 * User_TargetPrediction: Unlike the other vehicles in the pack, the Di-Cokka DOESN’T lead its’ shots. So this variable turns that behavior back on.
 * User_NoCorpseCrush: If on, the Di-Cokka will not crush corpses it drives over. Unlike other vehicles like the APC, the Di-Cokka never deliberately runs corpses over to stop Archviles.
 * User_RealisticTurretTurn: If on, the realistic turret turning will be enabled. Off by default.
@@ -49,6 +50,7 @@ Vertical traverse: 25 degrees per second, AKA 14.4 seconds for a 360 turn, 0.7 d
     - Original: This is a special color, it changes the Di-Cokka to the same shade of brown it has in Metal Slug.
     - Default: This is is a special color, it essentially removes the palette translation from the tank. Useful if say, you want to uncolor one through ACS.
 #### Props
+[[See also|Shared-vehicle-user-variables#prop-user-variables]]
 * User_TurretAngle: The angle relative to the Di-Cokka that the turret will be at, positive values shift it to the right, and negative values to the left. A value of -1 picks a random angle.
 * User_TurretPitch: The pitch relative to the Di-Cokka that the turret will be at, positive values shift it down, and negative values up. A value of -1 picks a random pitch. This value can be used by the Di-Cokka wreck, but is more or less ignored.
 * User_Color: Works the same as on the main Di-Cokka actor, see above for more information.
