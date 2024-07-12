@@ -83,7 +83,7 @@ Vertical traverse: 30 degrees per second, AKA 12 seconds for a 360 turn, 0.85 de
 
 Class name: MVP_APCAutocannon
 
-This is the APCs’ autocannon turret, unlike the machine gun, it doesn’t fire anywhere near as fast, however, it fires HE 30mm shells, which do far more damage per shot than the 50cal bullets, and also have the additional effect of exploding on impact, causing further damage in a short area around them.
+This is the APCs’ autocannon turret, unlike the machine gun, it doesn’t fire anywhere near as fast (Only 190RPM to the MG's 600RPM), however, it fires HE 30mm shells, which do far more damage per shot than the 50cal bullets, and also have the additional effect of exploding on impact, causing further damage in a short area around them.
 
 When the shells collide with water, they produce liquid explosions that do the same damage as the ground and air explosions, however the liquid explosions have an even smaller damage radius. The autocannon shells are also noticeably slower than the dual MGs’ bullets. It has 450 health, and is the APC’s most accurate weapon.
 
@@ -101,7 +101,7 @@ Vertical traverse: 30 degrees per second, AKA 12 seconds for a 360 turn, 0.85 de
 
 Class name: MVP_APCMGTurret
 
-This is a special turret, as instead of being a weapon mounted directly on the APC, it is instead the secondary turret that the autocannon turret has on top of itself. It has a slower fire rate than the large dual machine gun turret, and fires bullets that are slower than the 50cal rounds, but faster than the autocannon shells. These bullets are effectively projectile versions of the marines’ rifle hitscans. They do about twice as much damage per shot as the marines’ rifle does. This turret is also the weakest turret the APC has, with only 125 health, and less potent damage factors than most turrets.
+This is a special turret, as instead of being a weapon mounted directly on the APC, it is instead the secondary turret that the autocannon turret has on top of itself. It has a slower fire rate than the large dual machine gun turret (Only 420RPM compared to the large MG's 600RPM), and fires bullets that are slower than the 50cal rounds, but faster than the autocannon shells. These bullets are effectively projectile versions of the marines’ rifle hitscans. They do about twice as much damage per shot as the marines’ rifle does. This turret is also the weakest turret the APC has, with only 125 health, and less potent damage factors than most turrets.
 
 When firing, the MG will try to avoid attacking the exact same target as the autocannon, and try to seek alternative targets if it can find any around its’ shared target with the autocannon. That way the autocannon and MG can focus on different things when fighting groups of enemies for example. This behavior can be turned off by enabling User_FocusFire on the APC.
 
