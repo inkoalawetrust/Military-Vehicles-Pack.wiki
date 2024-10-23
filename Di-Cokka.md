@@ -23,7 +23,7 @@ Here is the list of the Di-Cokkas’ features (And differences from the rest of 
 * The Di-Cokkas’ turret does not use the realistic turret traverse that other vehicles use.
 * The Di-Cokka will only sometimes stop to let its’ turret fire, and only if it’s firing a volley.
 * Unlike every other vehicle. The Di-Cokka can feel pain like a normal monster, which causes the hull to stop momentarily, and the turret to flinch back. If it takes more than 40 damage at once, it will instead enter an extended pain state where the hull will stop for longer, and the turret will fly back and be knocked out for a bit, before it gets up again.
-* When the tank takes enough damage, it will begin spawning flame particles and play a different movement sound. When it’s destroyed, it simply falls apart instead of exploding like the other vehicles. When gibbed, it will also fall apart but after a few seconds will explode into a shower of debris, leaving nothing left.
+* When the tank takes enough damage, it will begin spawning flame particles and play a different movement sound. When it’s destroyed, it simply falls apart instead of exploding like the other vehicles. When gibbed, it will also fall apart but after a few seconds will explode into a shower of debris, leaving nothing behind.
 * The Di-Cokka is the first vehicle in the MVP to allow for palette translations without looking like ass. The tanks’ color can be changed with the User_Color variable, more info below.
 * The Di-Cokka uses as many Metal Slug sounds and graphics as I could find. Since it’s literally from a different game.
 * Unlike other vehicles, the Di-Cokka doesn’t explode when destroyed, and instead falls apart, like it does in Metal Slug.
