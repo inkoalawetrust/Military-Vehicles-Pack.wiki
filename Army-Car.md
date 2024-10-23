@@ -21,6 +21,8 @@ Editor number: 17000
 ### Description
 The Army Car is the first vehicle in the MVP, and the second weakest vehicle in pack. It's fast but fairly fragile. And it's only attacks are its' optional pain ray that stuns enemies, and the ability to drop 3 marines. It also has the ability to carry supplies that the player can use. The design of the car is based on [the Mowag Eagle II](https://www.flickr.com/photos/massimofoti/49067739727).
 
+If the car has it's pain ray when it drops its [marines](https://github.com/inkoalawetrust/Smart-Marines/wiki/Marine), it will form an [NPC group](https://github.com/inkoalawetrust/KAI/wiki/NPC-groups) with the marines, meaning that the marines will follow the car around and generally have their [group related perks used](https://github.com/inkoalawetrust/Smart-Marines/wiki/Group_mechanics). _This requires the smart marines to be loaded and will NOT work with the fallback ZDoom marines!_
+
 ### Pain ray
 ![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Army%20Car/Miscellaneous/MCR3H2H8.png)
 
