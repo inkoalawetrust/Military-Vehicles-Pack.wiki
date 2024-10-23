@@ -1,6 +1,3 @@
-> NOTE: As of 5/7/2023, marines are not affected by the radio commands. This will hopefully be fixed once I rewrite the Smart Marines and overhaul how NPC commands are handled.
-***
-
 ![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Radio/RADIA0.png)
 
 Class name: MVP_Radio
