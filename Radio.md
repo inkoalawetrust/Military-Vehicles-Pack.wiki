@@ -8,6 +8,8 @@ The radio is a tool that can be used by players to command friendly vehicles and
 
 The default order that friendly vehicles have depends on if any players are visible, if no players friendly to the vehicle are visible, it’ll wander by default, otherwise, it will randomly pick one of the friendly players in sight to follow around.
 
+Marines ordered by the radio will follow the order regardless of User_IgnoreOrders.
+
 ## Order types:
 ### Following
 The vehicle/marine will follow around the player that gave them the order. Similar to how friendly monsters already behave by default.
