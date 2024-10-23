@@ -26,7 +26,6 @@ Here is the list of the Di-Cokkas’ features (And differences from the rest of 
 * When the tank takes enough damage, it will begin spawning flame particles and play a different movement sound. When it’s destroyed, it simply falls apart instead of exploding like the other vehicles. When gibbed, it will also fall apart but after a few seconds will explode into a shower of debris, leaving nothing behind.
 * The Di-Cokka is the first vehicle in the MVP to allow for palette translations without looking like ass. The tanks’ color can be changed with the User_Color variable, more info below.
 * The Di-Cokka uses as many Metal Slug sounds and graphics as I could find. Since it’s literally from a different game.
-* Unlike other vehicles, the Di-Cokka doesn’t explode when destroyed, and instead falls apart, like it does in Metal Slug.
 
 ### Turret Traverse:
 [These traverse rates are based on the M4 Sherman.](http://afvdb.50megs.com/usa/m4sherman.html)
