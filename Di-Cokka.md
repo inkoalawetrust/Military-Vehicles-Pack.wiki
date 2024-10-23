@@ -1,4 +1,4 @@
-![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Metal%20Slug/Di-Cokka/Editor%20Sprites/MSV1Z2Z8.png?raw=true)
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Editor%20Sprites/MVPEA2A8.png?raw=true)
 
 Health: 600
 
@@ -64,7 +64,7 @@ Editor number: 17014
 
 The prop version of the Di-Cokka is fairly basic and boiler plate, it comes with the same assortment of variables all vehicle props do. More info on the user variables section above.
 ### Di-Cokka (Wreck)
-![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Metal%20Slug/Di-Cokka/Editor%20Sprites/MSV1%5B2%5B8.png)
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Editor%20Sprites/MVPEB2B8.png?raw=true)
 
 Class name: MVP_DiCokkaWreck
 
