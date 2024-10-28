@@ -1,0 +1,3 @@
+Certain vehicles in the MVP that drop marines, will also have those marines form a group with them, with the spawning vehicle as the leader. Making the marines dropped by the vehicle actually follow it around like friendly marines do with players. [[This also gives the smart marines their normal mechanics when in an NPC group|https://github.com/inkoalawetrust/Smart-Marines/wiki/Group-mechanics#vehicle-squads]]
+
+Currently the vehicles that form groups with their marines when dropping them are the the [[Army Car]] (If it's armed), and the [[APC]].
