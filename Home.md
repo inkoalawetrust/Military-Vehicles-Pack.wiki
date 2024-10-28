@@ -18,6 +18,7 @@ If this is causing too much lag, you can disable this feature by turning on the 
 # Shared features
 These are features shared by all or most vehicles:
 * Vehicles and marines on the same team cannot harm or infight with each other.
+* [[Certain vehicles that drop marines will form groups with them, where the marines follow the vehicle around.|Vehicle groups]]
 * Stops chasing their target after it goes out of sight for long enough. Usually configurable on a per-actor basis.
 * Working headlights that vehicles turn on when in a sector with a light level of 104 or less. Can be turned off entirely.
 * Static props of each vehicle, usually with empty, destroyed, and gibbed variants.
