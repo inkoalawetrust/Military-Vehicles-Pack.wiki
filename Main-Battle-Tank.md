@@ -160,7 +160,7 @@ Spread: Deflected bullets have a very wide angle of spread (20 degree radius con
 * User_Stationary: Makes the tank stay in place similar to the [[HECU tanks in Half-Life 1|https://combineoverwiki.net/wiki/M1A1_Abrams]].
 * User_CrushMode: Works similarly to the [[APCs' eponymous variable|APC#user-variables]], with the exception that it also handles how the tank deals with live enemies, not just corpses.
 * User_RWS: Which remote weapon station, if any, should the tank spawn with ? Values for the MG are "MG", "MachineGun", "MachineGun". And "Minigun" and "Gatling" for the minigun. You can also type in "Random" to spawn with one of the two randomly.
-* User_T72Mode: Replaces the M8V3-EX's bustle autoloader with a new revolutionary carousel autoloader/ejection system. And the transmission with a high quality Uralvagonzavod one. (Makes the tank reverse and half speed, and causes it to always trigger its semi-rare turret toss gib death, even when killed normally.)
+* User_T72Mode: Replaces the M6V3-EX's bustle autoloader with a new revolutionary carousel autoloader/ejection system. And the transmission with a high quality Uralvagonzavod one. (Makes the tank reverse at half speed, and causes it to always trigger its semi-rare turret toss gib death, even when killed normally.)
 * User_APSDelay: How many ticks of cooldown does the hard-kill APS have between shooting down projectiles ? Default is 0 which disables it entirely.
 * User_AltAPSDelay: Works like User_APSDelay, but for the soft-kill APS.
 * User_NoSmokescreen: The tank will not deploy smokescreens to conceal itself and others.
