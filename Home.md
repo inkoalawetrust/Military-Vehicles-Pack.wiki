@@ -24,6 +24,7 @@ These are features shared by all or most vehicles:
 * Static props of each vehicle, usually with empty, destroyed, and gibbed variants.
 * Vehicles will produce smoke when they are low on enough on health, which is a visual indicator along with being cool. Works on NPC and prop vehicles.
 * Vehicles generate warning zones when they are about to fire, are burning wrecks, ramming, etc. That warn marines to get out of the way if appropriate.
+* Vehicles that fall from the sky will produce impact effects that scale based on the force (Mass and velocity) of the impact. Like ground shaking, a crashing sound, etc. They will also apply crushing damage to actors beneath them.
 
 ## [[A radio that can order around friendly marines and vehicles.|Radio]]
 https://github.com/inkoalawetrust/Military-Vehicles-Pack/assets/56005600/623f90c1-cf2c-4f71-948a-e5189a246227
