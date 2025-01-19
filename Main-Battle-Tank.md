@@ -38,7 +38,26 @@ Editor number: 17016
 ### Description
 > The M6V3-EX is the latest variant of the M6 main battle tank. The biggest new feature of the -EX variant is the inclusion of two active protection systems. For stopping enemy anti tank weapons before they hit, even if detected. The M6V3 is armed with a 130mm smoothbore that can fire several types of ammunition based on the mission and situation, and can be mounted with a remote weapon station in addition to the coaxial machine gun, allowing the crew to fire from the safety of the tanks' interior.
 
-The MBT is the most powerful vehicle in the MVP. It can dish out damage just as well as it can soak it, being armed with a cannon that fires incredibly damaging shells depending on the target, or group of targets it is firing at. And a coaxial machine gun that it can fire between main gun reloads, and at very weak monsters. The tank can also attack by deliberately running over enemies, particularly melee-only enemies like Pinkies. It can also deploy smokescreens when in danger and take cover behind level geometry. It can also optionally be equipped with remote weapon stations to increase its' firepower, and active protection systems to stop incoming enemy projectiles from hitting the tank. When it retreats, it does so by actually reversing away, while also avoiding colliding with any obstacle behind it, as opposed to the rest of the MVP vehicles that simply turn around and drive away. It can even push thrustable obstacles out of the way as it drives around.
+The MBT is the most powerful vehicle in the MVP. It can dish out damage just as well as it can soak it, being armed with a cannon that fires incredibly damaging shells depending on the target, or group of targets it is firing at. And a coaxial machine gun that it can fire between main gun reloads, and at very weak monsters. The tank can also attack by deliberately running over enemies, particularly melee-only enemies like Pinkies. It can also deploy smokescreens when in danger and take cover behind level geometry. It can also optionally be equipped with remote weapon stations to increase its' firepower, and active protection systems to stop incoming enemy projectiles from hitting the tank. When it retreats, it does so by actually reversing away, while also avoiding colliding with any obstacle behind it, as opposed to the rest of the MVP vehicles that simply turn around and drive away. It can even push thrustable obstacles out of the way as it drives around. If a valid voice pack is passed to its' User_Voice variable, it will also play the specified crew sounds when performing certain actions.
+
+### Voice lines
+> [!NOTE]
+> Adding any of the custom loading voice types (LoadATGM, LoadHEAT, LoadAPFSDS) to a voice pack (Which the default voice pack does) actually alters the behavior of the tanks' loading, making it not choose any different rounds in the timespan after announcing what it'll load and actually firing!
+
+The tank has a _User_Voice_ variable, which, when set to the name of a valid loaded [[voice definition|https://github.com/inkoalawetrust/KAI/wiki/Voice-system#kai_voices]], will make the tank use the voices' tank-specific voice types when performing certain actions.
+
+The MVP already has a default voice for the tank called "M3V6" that you can use in your map editor to give the tank voice lines without needing to make a custom voice pack.
+
+Below is a list of the name of each custom voice type, and when it's used by the MBT:
+
+* EngineSmoke: Used whenever the tanks' engine begins to smoke (Health is low).
+* Hit: Used whenever the tank takes a significant amount of the damage, the higher the damage, the more likely the crew is to say one of these lines.
+* Ditch: Used when the tank is destroyed but the crew survives and is about to bail.
+* LoadATGM: Used when the ATGM is loaded as the ammo type.
+* LoadHEAT: Ditto, but for the HEAT shell.
+* LoadAPFSDS: Ditto, but for the APFSDS shell.
+* Load: Generic loading voicelines, regardless of ammo type, if any of the ammo voice types above are not defined, the tank falls back to this, i.e if no LoadATGM lines are included, it will instead utter the "Load" voice type, if it has any voice lines.
+* Smoke: Used when the tank deploys a smoke screen.
 
 ### Running over enemies
 In addition to all of its' firepower, the tank chassis has the ability to deliberately run over enemies as an attack, along with being able to push obstacles out of the way (And crush them if they are destructible). It mostly sticks to running over melee-only enemies like Pinkies, and will avoid running over any enemies when it has less than 1000 health, opting to retreat instead since it can't afford to take any more damage.
@@ -136,23 +155,23 @@ In addition, the tank also has a [[soft-kill APS|https://en.wikipedia.org/wiki/A
 ## Projectile deflection
 As you would expect, the MBT is effectively bulletproof from small arms fire.
 
-### 7.62mm bullets (MVP_RifleBullet):
+### All deflectable projectiles (Such as MVP_RifleBullet)
 Deflection chance: Almost always deflects off the tank.
 
-Damage reduction: Deflected bullets only do 50-80% of the damage they would otherwise do.
+Damage reduction: Deflected bullets only do 60% of the damage they would otherwise do.
 
-Velocity reduction: Deflected bullets lose about 0-30% of their original velocity.
+Velocity reduction: Deflected bullets lose 30% of their original velocity.
 
 Spread: Deflected bullets have a very wide angle of spread (20 degree radius cone).
 
-### 12.7mm bullets (MVP_50CalBullet):
-Deflection chance: Almost always deflects off the tank.
+### 12.7mm bullets ([[LargeRifleBullet|Damage-factors-and-types#smalllargeriflebullet]]):
+Deflection chance: Often deflects off the tank.
 
-Damage reduction: Deflected bullets only do 60-80% of the damage they would otherwise do.
+Damage reduction: Same as normal.
 
-Velocity reduction: Deflected bullets lose about 0-30% of their original velocity.
+Velocity reduction: Same as normal.
 
-Spread: Deflected bullets have a very wide angle of spread (20 degree radius cone).
+Spread: Deflected bullets have a tighter angle of spread (10 degree radius cone).
 
 ## User variables
 [[See also|Shared-vehicle-user-variables#general-user-variables]]
@@ -165,6 +184,7 @@ Spread: Deflected bullets have a very wide angle of spread (20 degree radius con
 * User_AltAPSDelay: Works like User_APSDelay, but for the soft-kill APS.
 * User_NoSmokescreen: The tank will not deploy smokescreens to conceal itself and others.
 * User_NoHullDown: The tank will not take cover behind level geometry when it can.
+* User_Voice: The name of the voice pack that the tank should use.
 
 ## Props
 ### Main Battle Tank (Prop)
