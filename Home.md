@@ -51,22 +51,10 @@ Vehicles can bounce off certain projectiles that hit them. Complete with ricoche
 ### Players with god mode on, and player pawns and monsters with [+INVULNERABLE](https://zdoom.org/wiki/Actor_flags#INVULNERABLE) and/or [+NODAMAGE](https://zdoom.org/wiki/Actor_flags#INVULNERABLE):
 #### 7.62mm bullets (MVP_RifleBullet):
 Deflection chance: Always deflects
-
-Damage reduction: Deflected bullets only do 40-60% of the damage they would otherwise do.
-
-Velocity reduction: Deflected bullets lose about 0-30% of their original velocity.
-
-Spread: Deflected bullets have a fairly wide angle of spread when hitting the player.
 #### 12.7mm bullets (MVP_50CalBullet):
 > Note: When 12.7mm bullets are deflected, they lose their ability to rip through multiple actors.
 
 Deflection chance: Always deflects
-
-Damage reduction: Deflected bullets only do 40-60% of the damage they would otherwise do.
-
-Velocity reduction: Deflected bullets lose about 0-30% of their original velocity.
-
-Spread: Deflected bullets have a fairly wide angle of spread when hitting the player.
 ### Actors who spawned with 2000+ health and do not bleed:
 > Note: The actor must NOT have the Invulnerable or NoDamage flags !
 #### 7.62mm bullets (MVP_RifleBullet):
