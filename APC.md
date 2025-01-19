@@ -40,14 +40,31 @@ The design of the APC is based on the [Lazar 3](https://en.wikipedia.org/wiki/La
 
 ## Projectile deflection
 Like the real vehicle it is modeled after. The APC is fairly well protected against 7.62mm rounds, such as the ones that its’ autocannons' machine gun fires. These are the deflection stats for hits from enemy small machine guns:
-### 7.62mm bullets (MVP_RifleBullet):
-Deflection chance: Somewhat low chance of the round being deflected at all.
+### All deflectable projectiles
+Deflection chance: Low chance of the projectiles being deflected.
+
+Damage reduction: Deflected projectiles only do 75% of the damage they would otherwise do.
+
+Velocity reduction: Deflected bullets lose about 20% of their original velocity.
+
+Spread: Deflected bullets have a now angle of spread after hitting the APC.
+### 7.62mm bullets ([[RifleBullet|Damage-factors-and-types#smalllargeriflebullet]]):
+Deflection chance: Low to decent chance of the round being deflected.
 
 Damage reduction: Deflected bullets only do 40-60% of the damage they would otherwise do.
 
-Velocity reduction: Deflected bullets lose about 0-30% of their original velocity.
+Velocity reduction: Same as all deflectables.
 
-Spread: Deflected bullets have a fairly wide angle of spread when hitting the APC.
+Spread: Same as all deflectables.
+
+### 12.7mm bullets (LargeRifleBullet)
+Deflection chance: Very low chance.
+
+Damage reduction: Deflected bullets only do 85-90% of the damage they would otherwise do.
+
+Velocity reduction: Same as all deflectables.
+
+Spread: Same as all deflectables.
 
 ### User variables
 [[See also|Shared-vehicle-user-variables#general-user-variables]]
