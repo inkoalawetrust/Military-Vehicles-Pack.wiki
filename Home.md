@@ -1,4 +1,5 @@
-> NOTE: It is HEAVILY recommended that you use this mod along with the latest version of my [Smart Marines](https://github.com/inkoalawetrust/Smart-Marines) mod, which the MVP explicitly supports and uses, if you don’t, then marine spawning vehicles will fall back to using the awful default ZDoom marines instead. Do NOT report any bugs that involve not loading the MVP along with the marines.
+> [!NOTE]
+> It is HEAVILY recommended that you use this mod along with the latest version of my [Smart Marines](https://github.com/inkoalawetrust/Smart-Marines) mod, which the MVP explicitly supports and uses, if you don’t, then marine spawning vehicles will fall back to using the awful default ZDoom marines instead. Do NOT report any bugs that involve not loading the MVP along with the marines.
 ***
 
 Welcome to the Military Vehicles Pack wiki. This wiki contains the documentation for the MVP, with stats and information on what each vehicle can do. ALong with other information like common features. The mod requires the [KAI library](https://github.com/inkoalawetrust/KAI) to run, so it's recommended you load whichever the latest KAI release is before the MVP in your load order.
