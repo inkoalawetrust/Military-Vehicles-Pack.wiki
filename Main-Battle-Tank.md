@@ -185,6 +185,7 @@ Spread: Deflected bullets have a tighter angle of spread (10 degree radius cone)
 * User_NoSmokescreen: The tank will not deploy smokescreens to conceal itself and others.
 * User_NoHullDown: The tank will not take cover behind level geometry when it can.
 * User_Voice: The name of the voice pack that the tank should use.
+* User_Color: The color of the tank, available colors are white, black, red, orange, yellow, blue, olive, random (Self explanatory), and default (No color translation).
 
 ## Props
 ### Main Battle Tank (Prop)
