@@ -41,3 +41,38 @@ The spawner has the following custom arguments:
 - Amount: How many drones to spawn inside the spawner area.
 - Radius, Height: The radius and height of the spawners' bounding box, the size passed will also be visible within UDB.
 - Flags: Flags for both the spawner itself and the drones it spawns, the flags are self explanatory from inside UDB.
+
+# Quadcopter
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Panopticon/Quadcopter/Flying/PND2B2B8.png?raw=true)
+
+Health: 50
+
+Class name: MVP_Quadcopter
+
+Editor name: Quadcopter
+
+Editor folder: Vehicles/Panopticon
+Editor number: 17025
+
+### Description
+The quadcopter is a nimble flying drone that can fire on the move, dodge projectiles, stay away from enemies and other threats like hazards, scale incoming obstacles in advance, and even walk on the ground. It's armed with a small machine gun that it fires in bursts of 3, and while it's not particularly durable, it makes up for it by being a much smaller and nimbler target that doesn't need to ever stop to fire (And there being copious amounts of them).
+
+In addition to their flying mode, they can also land on the ground and walk around, which they sometimes do when idle, or when chasing a target and happen to be close to the ground (In that case, they are also even more likely to do it if there's little airspace), and will take off again when the situation is too dangerous, they can't fire at their target, or their target is unreachable on foot. When walking, they are much slower, but can get away with firing much longer bursts (Albeit with recoil and less accuracy) than they would in the air. Placing a drone on the floor will also make it initially spawn on the ground.
+
+Like other vehicles, the drones support NPC orders like wandering, staying still, and following.
+
+### [[Drone swarms|Vehicle groups]]
+In addition to working alone, quadcopters (And loitering drones) can be added together within _MVP_DroneSwarm_ groups, this NPC group type allows flying drones in it to do the following:
+- Quadcopters within the swarm will avoid having overlapping targets, that is, if a quadcopter in the group has the same target as another, it will try finding a different target instead.
+- Loitering drones added within the group will pick random quadcopters within the group (If any) to follow around.
+- If the groups' leader is not another quadcopter or loitering drone, the quadcopters within the group will begin following the leading actor around. Allowing you to assign drone swarms to NPCs and players.
+
+[[The method for creating drone swarms is the same as any other NPC groups.|https://github.com/inkoalawetrust/KAI/wiki/KAI_NPCGroup#creategroupacs]]
+
+> ScriptCall ("KAI_NPCGroup","CreateGroupACS","Me and the boys",69,0,"MVP_DroneSwarm");
+
+### User variables
+- [[User_RetreatDistance|Shared-vehicle-user-variables#general-user-variables]]: How much distance the drone keeps from very dangerous enemies, default is 384 map units. Setting this to -1 turns off the drone from keeping any distance at all, even from targets below the threshold, however it will still keep a minimum distance to not bump right at enemies.
+- [[User_NoHeadlights|Shared-vehicle-user-variables#general-user-variables]]: Turns off the single front eye light on the drone.
+- User_DodgeRange: How close projectiles must be for the drone to dodge them, default range is 256. -1 turns off projectile dodging entirely, which also happens to make them a lot less dangerous.
+- User_NoWalking: Turns off the drones' ability to walk on the ground entirely.
