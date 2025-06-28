@@ -61,6 +61,16 @@ In addition to their flying mode, they can also land on the ground and walk arou
 
 Like other vehicles, the drones support NPC orders like wandering, staying still, and following.
 
+### Gyrojet variant
+Class name: MVP_GyrojetQuadcopter
+
+Editor name: Quadcopter (Gyrojet)
+
+Editor folder: Vehicles/Panopticon
+Editor number: 17026
+
+This is an orange colored variant of the normal quadcopter, it's only real difference from the normal quadcopters is that it fires recoilless explosive gyrojet rounds instead of normal bullets, which can also track enemies for as long as their engines are active.
+
 ### [[Drone swarms|Vehicle groups]]
 In addition to working alone, quadcopters (And loitering drones) can be added together within _MVP_DroneSwarm_ groups, this NPC group type allows flying drones in it to do the following:
 - Quadcopters within the swarm will avoid having overlapping targets, that is, if a quadcopter in the group has the same target as another, it will try finding a different target instead.
