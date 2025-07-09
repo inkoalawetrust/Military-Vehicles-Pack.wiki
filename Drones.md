@@ -10,6 +10,7 @@ Class name: MVP_KamikazeDrone
 Editor name: Loitering Munition
 
 Editor folder: Vehicles/Panopticon
+
 Editor number: 17024
 
 ### Description
@@ -32,6 +33,7 @@ Class name: MVP_DroneGlobSpawner
 Editor name: Loitering Swarm
 
 Editor folder: Vehicles/Panopticon
+
 Editor number: 18001
 
 ### Description
@@ -52,6 +54,7 @@ Class name: MVP_Quadcopter
 Editor name: Quadcopter
 
 Editor folder: Vehicles/Panopticon
+
 Editor number: 17025
 
 ### Description
@@ -67,22 +70,67 @@ Class name: MVP_GyrojetQuadcopter
 Editor name: Quadcopter (Gyrojet)
 
 Editor folder: Vehicles/Panopticon
+
 Editor number: 17026
 
 This is an orange colored variant of the normal quadcopter, it's only real difference from the normal quadcopters is that it fires recoilless explosive gyrojet rounds instead of normal bullets, which can also track enemies for as long as their engines are active.
-
-### [[Drone swarms|Vehicle groups]]
-In addition to working alone, quadcopters (And loitering drones) can be added together within _MVP_DroneSwarm_ groups, this NPC group type allows flying drones in it to do the following:
-- Quadcopters within the swarm will avoid having overlapping targets, that is, if a quadcopter in the group has the same target as another, it will try finding a different target instead.
-- Loitering drones added within the group will pick random quadcopters within the group (If any) to follow around.
-- If the groups' leader is not another quadcopter or loitering drone, the quadcopters within the group will begin following the leading actor around. Allowing you to assign drone swarms to NPCs and players.
-
-[[The method for creating drone swarms is the same as any other NPC groups.|https://github.com/inkoalawetrust/KAI/wiki/KAI_NPCGroup#creategroupacs]]
-
-> ScriptCall ("KAI_NPCGroup","CreateGroupACS","Me and the boys",69,0,"MVP_DroneSwarm");
 
 ### User variables
 - [[User_RetreatDistance|Shared-vehicle-user-variables#general-user-variables]]: How much distance the drone keeps from very dangerous enemies, default is 384 map units. Setting this to -1 turns off the drone from keeping any distance at all, even from targets below the threshold, however it will still keep a minimum distance to not bump right at enemies.
 - [[User_NoHeadlights|Shared-vehicle-user-variables#general-user-variables]]: Turns off the single front eye light on the drone.
 - User_DodgeRange: How close projectiles must be for the drone to dodge them, default range is 256. -1 turns off projectile dodging entirely, which also happens to make them a lot less dangerous.
 - User_NoWalking: Turns off the drones' ability to walk on the ground entirely.
+
+# Tracked drone
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Editor%20Sprites/MVPEF2.png)
+
+Health: 60
+
+Class name: MVP_GunDrone
+
+Editor name: Tracked Drone
+
+Editor folder: Vehicles/Panopticon
+
+Editor number: 17027
+
+### Description
+A simple small tracked drone, its' only attack is firing a burst of 3 5.56mm bullets, or if the target is too far away, a single more accurate round. It can also try to dodge projectiles, avoid hazards, and keeps a certain amount of distance from its' target based on how dangerous it is, keeping double that distance when low on health, and reversing if the target is TOO close. It also drives away from its' turrets target if said target is too high up for the turret to hit it, so that it can get a better shot.
+
+This drone is essentially the closest thing in the MVP to Doom's vanilla zombieman.
+
+### User variables: 
+- User_RetreatDistance: Since the drone keeps different amounts of distance from its' target based on its' threat level. This variable instead determines the range to the target at which the drone will start reversing away instead. Default is 256
+- User_DodgeRange: How close projectiles can get to the drone before it begins driving away from them. Default is 384.
+
+# Large tracked drone
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Editor%20Sprites/MVPEF8.png)
+
+Health: 250
+
+Class name: MVP_BigGunDrone
+
+Editor name: Large Tracked Drone
+
+Editor folder: Vehicles/Panopticon
+
+Editor number: 17028
+
+### Description
+
+The original, much bigger variant of the tracked drone. It fires more powerful 7.62mm bullets and instead of being limited to 3 shots or 1, this drone can switch between firing single accurate shots, decently accurate bursts, or full auto based on the actual chance of hitting its' target at the given range and target size. In addition it is armed with a rocket pod that can fire 3 rockets at a time, that it particularly uses against crowds of enemies and strong enemies.
+Besides its' stronger attacks, it also has all the same features as its' smaller version such as dodging, plus a few improved (And more expensive to run) ones like less jittery reversing, and most importantly, being able to take cover from whatever the turret is currently attacking to avoid exposing itself.
+
+### User variables:
+Besides supporting the smaller drones' own variables, it also has the following:
+- User_NoCover: If turned on, this drone will not search for cover to hide behind when attacking.
+
+# [[Drone swarms|Vehicle groups]]
+In addition to working alone, drones can be added together within _MVP_DroneSwarm_ groups, this NPC group type allows drones in it to do the following:
+- Drones within the swarm will avoid having overlapping targets, that is, if a drone in the group has the same target as another, it will try finding a different target instead.
+- Loitering drones added within the group will pick random quadcopters within the group (If any) to follow around.
+- If the groups' leader is not a very [[non-threatening|https://github.com/inkoalawetrust/KAI/wiki/Threat-assessment]] actor or loitering drone, the drones within the group will begin following the leading actor around. Allowing you to assign drone swarms to NPCs and players. For example, you could make a large tracked drone the leader of the swarm (And even add a few of them as members) to have them all follow that larger, more dangerous drone.
+
+[[The method for creating drone swarms is the same as any other NPC groups.|https://github.com/inkoalawetrust/KAI/wiki/KAI_NPCGroup#creategroupacs]]
+
+> ScriptCall ("KAI_NPCGroup","CreateGroupACS","Me and the boys",69,0,"MVP_DroneSwarm");
