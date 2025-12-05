@@ -16,6 +16,9 @@ The SPAAG is the AA variant of the MBT. It's armed with 2 autocannons that can f
 
 Besides that, the hull more or less behaves like the MBT's, except that the SPAAG is a lot more skittish about attacking, by default its' User_RetreatDistance is 2048 map units, and the only crush modes are passive crushing or none at all. In addition, it doesn't have the APS, can't deploy smoke screens, and User_T72Mode doesn't do anything on it. Like the MLRS, it's mostly a support unit.
 
+> [!NOTE]
+> The User_T72Mode, User_APSDelay, User_AltAPSDelay, and User_NoSmokescreen user variables are not meant to do anything on the SPAAG and should be left alone, as it isn't supposed to have those features.
+
 ### Props
 [[See here|Main-Battle-Tank#props]]
 
