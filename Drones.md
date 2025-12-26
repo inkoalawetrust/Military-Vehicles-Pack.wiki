@@ -132,6 +132,32 @@ Besides its' stronger attacks, it also has all the same features as its' smaller
 Besides supporting the smaller drones' own variables, it also has the following:
 - User_NoCover: If turned on, this drone will not search for cover to hide behind when attacking.
 
+# Strider
+![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Panopticon/Strider/Idle/PNS3A2.png?raw=true)
+
+Health: 600
+
+Class name: MVP_Strider
+
+Editor name: Strider
+
+Editor folder: Vehicles/Panopticon
+
+Editor number: 17029
+
+### Description
+> Lorem ipsum.
+
+### User variables
+Besides supporting the stock variables like User_DefaultOrder, User_SpawnMoving and User_ChaseTime, it also supports:
+- User_JumpMode: How far the Strider can jump when navigating terrain, 0 disables jumping for navigation or retreating, 1 uses the default values (Default, obviously), and 1 doubles its' jump height and other jumping properties.
+- User_DodgeRange: How close an incoming projectile has to be for the Strider to dodge it, default is 512 map units.
+- User_RetreatDistance: How close the Strider's target has to be before it jumps away from them, only affects powerful enemies, default is 512 map units.
+- User_NoCover: Disables the Strider from trying to take cover behind nearby objects.
+- User_Color: The color of the Strider, available colors are: White, Black, Yellow, Orange, Red, Blue, Default, and Random.
+- User_NoParkour: Disables parkouring behavior like crouching under tight spaces, climbing steep inclines like walls, jumping over gaps, etc.
+- User_APS: Enables an optional Active Protection System [[similar to the one on the MBT|Main-Battle-Tank#hard-kill-aps]] but with worse performance, allowing the Strider to shoot down incoming slow projectiles. Default is 0 (No APS), the value is the cooldown before the Strider can shoot down another projectile again.
+
 # [[Drone swarms|Vehicle groups]]
 In addition to working alone, drones can be added together within _MVP_DroneSwarm_ groups, this NPC group type allows drones in it to do the following:
 - Drones within the swarm will avoid having overlapping targets, that is, if a drone in the group has the same target as another, it will try finding a different target instead.
