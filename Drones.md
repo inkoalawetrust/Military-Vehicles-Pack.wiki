@@ -148,6 +148,10 @@ Editor number: 17029
 ### Description
 > Lorem ipsum.
 
+A large bipedal robot, it's armed with a nose mounted machine gun, two miniguns, two rocket pods, a grenade launcher, and can also use its' legs to perform melee attacks, and uses all of those weapons appropriately. The nose gun itself can switch between single shot, burst, and full auto based on its' chance of hitting its' target, it also uses the grenade launcher mainly to fire over obstacles like walls that enemies as hiding behind.
+
+Beyond attacks, it can also run, dodge, jump to cross terrain/dodge/fall back etc, take cover, crouch to navigate tight sectors and sneak up on players, retreat from enemies and hazards (Includning by walking backwards), and so on. Essentially, it's not a vehicle as much as it is a large infantry unit, so it's closer to [[the marines|https://github.com/inkoalawetrust/Smart-Marines/wiki/Marine]] than any vehicle.
+
 ### User variables
 Besides supporting the stock variables like User_DefaultOrder, User_SpawnMoving and User_ChaseTime, it also supports:
 - User_JumpMode: How far the Strider can jump when navigating terrain, 0 disables jumping for navigation or retreating, 1 uses the default values (Default, obviously), and 1 doubles its' jump height and other jumping properties.
