@@ -160,7 +160,7 @@ Besides supporting the stock variables like User_DefaultOrder, User_SpawnMoving 
 - User_NoCover: Disables the Strider from trying to take cover behind nearby objects.
 - User_Color: The color of the Strider, available colors are: White, Black, Yellow, Orange, Red, Blue, Default, and Random.
 - User_NoParkour: Disables parkouring behavior like crouching under tight spaces, climbing steep inclines like walls, jumping over gaps, etc.
-- User_APS: Enables an optional Active Protection System [[similar to the one on the MBT|Main-Battle-Tank#hard-kill-aps]] but with worse performance, allowing the Strider to shoot down incoming slow projectiles. Default is 0 (No APS), the value is the cooldown before the Strider can shoot down another projectile again.
+- User_APS: Enables an optional Active Protection System [[similar to the one on the MBT|Main-Battle-Tank#hard-kill-aps]] but with worse performance, allowing the Strider to shoot down incoming slow projectiles, as long as they are not coming in from too high of an angle. Default is 0 (No APS), the value is the cooldown before the Strider can shoot down another projectile again.
 
 # [[Drone swarms|Vehicle groups]]
 In addition to working alone, drones can be added together within _MVP_DroneSwarm_ groups, this NPC group type allows drones in it to do the following:
