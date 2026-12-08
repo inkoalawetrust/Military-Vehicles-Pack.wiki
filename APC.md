@@ -7,6 +7,7 @@ Class name: MVP_APC
 Editor name: Armored Personnel Carrier
 
 Editor folder: Vehicles/APC
+
 Editor number: 17009
 
 ### [[Aliases]]
