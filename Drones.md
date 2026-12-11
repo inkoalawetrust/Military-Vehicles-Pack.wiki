@@ -131,6 +131,7 @@ Besides its' stronger attacks, it also has all the same features as its' smaller
 ### User variables:
 Besides supporting the smaller drones' own variables, it also has the following:
 - User_NoCover: If turned on, this drone will not search for cover to hide behind when attacking.
+- User_NoRockets: If turned on, this drone will never use its rocket pod.
 
 # Strider
 ![](https://github.com/inkoalawetrust/Military-Vehicles-Pack/blob/main/Sprites/Vehicles/Panopticon/Strider/Idle/PNS3A2.png?raw=true)
