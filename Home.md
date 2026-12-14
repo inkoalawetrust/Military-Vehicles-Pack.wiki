@@ -21,7 +21,7 @@ These are features shared by all or most vehicles:
 * Vehicles and marines on the same team cannot harm or infight with each other.
 * [[Certain vehicles that drop marines will form groups with them, where the marines follow the vehicle around.|Vehicle groups]]
 * Stops chasing their target after it goes out of sight for long enough. Usually configurable on a per-actor basis.
-* Working headlights that vehicles turn on when in a sector with a light level of 104 or less. Can be turned off entirely.
+* Working headlights that vehicles turn on when in a sufficiently dark sector. Can be turned off entirely.
 * Static props of each vehicle, usually with empty, destroyed, and gibbed variants.
 * Vehicles will produce smoke when they are low on enough on health, which is a visual indicator along with being cool. Works on NPC and prop vehicles.
 * Vehicles generate warning zones when they are about to fire, are burning wrecks, ramming, etc. That warn marines to get out of the way if appropriate.
@@ -109,9 +109,11 @@ A lot of the behavior of each vehicle can be [controlled using user variables](h
 * User_ChaseTime: How long the vehicle will chase it’s target while it’s out of sight, before giving up on it. Default value is 17. Negative values make the vehicle chase it’s target forever, like normal monsters.
 * User_DefaultOrder: This specifies the order the vehicle follows once spawned, by default, the vehicle will check for all players visible and friendly to it, and pick one of them randomly to follow around, if no friendly players are in sight, then it will instead wander on its’ own. Available options include “Stay”, “Follow”, and “Wander”, for more information on them read the section on the radio tool.
 
+> [!NOTE]
+> As of 14/12/2026. The ability to turn prop headlights on and off by changing the user variable has been broken due to a rewrite of the headlight system. This regression should be reverted in the following days.
 And these are the variables also shared by all vehicle props:
 * User_Destructible: If on, the vehicle (And any turrets on it by extension) will become destructible, the prop versions of each vehicle have the exact same health amounts and damage factors as the main NPC versions.
-* User_NoHeadlights: This flag has a special usage for props, if turned on, the vehicle just has its’ headlights off, period. No dynamic updating based on light level (Since nobody is inside to turn them on and off.). By default the headlights are on (To avoid confusion from the variables’ name), you have to set this to true to turn them off. It can also be dynamically turned on and off with SetUserVariable(), to turn the lights on and off.
+* User_NoHeadlights: This flag has a special usage for props, if turned on, the vehicle just has its’ headlights off, period. No dynamic updating based on light level (Since nobody is inside to turn them on and off.). By default the headlights are on (To avoid confusion from the variables’ name), you have to set this to true to turn them off. Mappers can also dynamically turn them on and off with the SetUserVariable() ACS function.
 * User_IdleSound: Makes the empty vehicle play the’ idle engine sound that it plays in its’ Spawn state.
 
 # Vehicles
